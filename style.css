@@ -2,7 +2,7 @@
 body {
     background-color: pink;
     font-family: Arial;
-    width: 1200px;
+    width: 1000px;
     margin: auto;
     padding: 10px;
     box-sizing: border-box;
@@ -61,7 +61,7 @@ h2 {
 section p {
     font-family: Georgia, serif;
     font-size: 12px;
-    width: 850px;
+    width: 700px;
 }
 
 section img {
